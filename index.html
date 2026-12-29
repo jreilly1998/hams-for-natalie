@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hams for Natalie</title>
+<meta name="claude:search" content="A deadpan joke fundraiser collecting 115 hams so Natalie can get a new iPhone. Visitors pledge hams, watch a balance scale tip toward the phone, and get a receipt. Pink and maroon butcher-shop look. Also: parody charity page, ham donation drive, gag crowdfunding site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f7b3ae,#3a0f18);--ink:light-dark(#3d0a16,#ffe3df);
+--deep:light-dark(#6b1426,#23070d);--on:#ffe9e5;
+--paper:light-dark(#fff,#4c1722);--gold:#ffc83d;--line:light-dark(#3d0a16,#f7b3ae)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{font-family:"Alfa Slab One",Rockwell,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,52px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}
+p{margin:14px 0 0;max-width:62ch}
+a{color:inherit}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(24px,4vw,64px);align-items:center}
+.top{align-items:start}
+header{padding-top:clamp(24px,4vw,48px)}
+#scale{width:100%;display:block}
+.btn,button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:0;border-radius:6px;background:var(--gold);color:#3d0a16;font:600 17px "Work Sans",sans-serif;text-decoration:none;cursor:pointer}
+header .btn{margin-top:24px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.deep{background:var(--deep);color:var(--on)}
+.white{background:var(--paper)}
+.count{font:400 clamp(28px,4vw,40px)/1.1 "Alfa Slab One",Georgia,serif}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin-top:24px}
+#grid svg{width:100%;aspect-ratio:3/2;opacity:.2}#grid svg.on{opacity:1}
+label,legend{font-weight:600;padding:0}
+fieldset{border:0;margin:20px 0 0;padding:0}
+.opt{display:flex;gap:12px;align-items:center;min-height:48px;padding:8px 0;border-bottom:1px solid currentColor;font-weight:400;cursor:pointer}
+.opt input{width:20px;height:20px;accent-color:var(--gold);flex:none}
+.opt b{flex:none;width:5.6em}
+#who{display:block;width:100%;min-height:48px;margin:6px 0 20px;padding:8px 12px;border:2px solid var(--on);border-radius:6px;background:#fff;color:#3d0a16;font:16px "Work Sans",sans-serif}
+#slip{margin-top:20px;padding:18px 20px;background:#fff;color:#3d0a16;border-radius:4px}
+#slip p{margin:0 0 6px}#slip p:last-of-type{margin:0}
+#undo{background:none;color:inherit;text-decoration:underline;padding:0;min-height:44px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;margin-top:20px}
+.bar i{grid-column:1/-1;height:22px;background:var(--deep);min-width:2px}
+.bar.big i{background:var(--gold)}
+:root[data-theme=dark] .bar i{background:var(--bg)}
+.bar b{white-space:nowrap}
+ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px}
+ol p,dd{margin:8px 0 0}
+dl{margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px clamp(24px,4vw,64px)}
+dt{font-weight:600;font-size:19px}dd{max-width:60ch}
+.small{font-size:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9673f"/><stop offset="1" stop-color="#9c2f2b"/></linearGradient>
+<clipPath id="cl"><path d="M22 14C50 0 82 12 102 36L104 46C88 62 58 80 24 72Z"/></clipPath>
+<symbol id="ham" viewBox="0 0 126 84">
+<g fill="#fff3df"><rect x="94" y="35" width="24" height="12" rx="5"/><circle cx="117" cy="35" r="7"/><circle cx="117" cy="47" r="7"/></g>
+<path d="M22 14C50 0 82 12 102 36L104 46C88 62 58 80 24 72Z" fill="url(#gl)"/>
+<g clip-path="url(#cl)"><path d="M20 62C52 74 84 58 108 38V84H20Z" fill="#6b1426" opacity=".35"/>
+<path d="M36 0L86 70M54 0L104 70M72 0L112 56M34 84L76 0M52 84L94 8M72 78L106 16" stroke="#6b1426" stroke-width="2" opacity=".55"/>
+<path d="M30 14C54 5 78 14 94 32" stroke="#ffc08a" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<ellipse cx="24" cy="43" rx="18" ry="30" fill="#fff0e4"/><ellipse cx="24" cy="43" rx="14" ry="25" fill="#ee7f86"/>
+<path d="M17 28C24 24 32 32 31 42M16 56C22 62 29 58 31 52" stroke="#ffc2c0" stroke-width="3" fill="none" stroke-linecap="round"/>
+<ellipse cx="23" cy="43" rx="5" ry="7" fill="#fff3df"/><ellipse cx="23" cy="43" rx="2" ry="3.5" fill="#c98f6d"/>
+</symbol></defs></svg>
+
+<header><div class="in two">
+<div>
+<h1>Natalie needs a new phone. We are accepting ham.</h1>
+<p>A new iPhone costs roughly 115 hams. We checked the math once and saw no reason to check it again.</p>
+<p>Cash would be simpler. We understand that.</p>
+<a class="btn" href="#pledge">Pledge a ham</a>
+</div>
+<svg id="scale" viewBox="0 0 560 430" role="img" aria-label="A balance scale with hams on one side and a phone on the other"></svg>
+</div></header>
+
+<section class="deep" id="pledge"><div class="in two top">
+<div>
+<h2>Progress toward phone</h2>
+<p class="count" aria-live="polite"><span id="n">1</span> of 115 hams</p>
+<p id="status"></p>
+<div id="grid" aria-hidden="true"></div>
+</div>
+<form id="form">
+<h2>Make a pledge</h2>
+<fieldset><legend>Number of hams</legend><div id="opts"></div></fieldset>
+<p><label for="who">Name of ham donor</label></p>
+<input id="who" maxlength="40" autocomplete="off" placeholder="Anonymous is fine">
+<button>Pledge ham</button>
+<div id="slip" role="status" hidden></div>
+<p class="small">Pledges are recorded in this browser only. No ham will be charged to your card.</p>
+</form>
+</div></section>
+
+<section class="white"><div class="in two top">
+<div>
+<h2>How we arrived at 115</h2>
+<p>We took a $1,099 phone and divided it by a $9.56 ham. The result was 114.96 hams, which we rounded up, because nobody wants to receive 0.96 of a ham.</p>
+<p>At $9.56, this is a modest ham. If you bring a nicer one, it still counts as one ham. We are not set up for nuance.</p>
+</div>
+<div id="bars"></div>
+</div></section>
+
+<section><div class="in">
+<h2>Where your ham goes</h2>
+<ol>
+<li><h3>You bring a ham</h3><p>Bone-in, boneless and spiral-cut are treated equally here.</p></li>
+<li><h3>We count the ham</h3><p>One person counts. A second person confirms that it is a ham.</p></li>
+<li><h3>The ham becomes a phone</h3><p>We are still working on this step.</p></li>
+<li><h3>Natalie gets the phone</h3><p>Natalie will be able to make calls, including to thank you for the ham.</p></li>
+</ol>
+</div></section>
+
+<section class="white"><div class="in">
+<h2>Reasonable questions</h2>
+<dl>
+<div><dt>Does Apple accept ham?</dt><dd>Not at this time.</dd></div>
+<div><dt>Can I just give Natalie money?</dt><dd>You could, but then we would have to redo the website.</dd></div>
+<div><dt>Is a turkey okay?</dt><dd>This is a ham fundraiser.</dd></div>
+<div><dt>Is my ham tax deductible?</dt><dd>No. Please do not bring this up with your accountant.</dd></div>
+<div><dt>Where are the hams being kept?</dt><dd>We had hoped the phone would come together faster than this.</dd></div>
+<div><dt>What if you raise more than 115 hams?</dt><dd>Natalie gets a case.</dd></div>
+<div><dt>Can I get my ham back?</dt><dd>Within three days, yes. After that, you will not want it.</dd></div>
+<div><dt>Does Natalie like ham?</dt><dd>It has not come up.</dd></div>
+</dl>
+</div></section>
+
+<footer class="deep"><div class="in">
+<h2>Thank you for considering ham.</h2>
+<p>Hams for Natalie is not a registered charity, a business, or a good idea. It is a joke. Please do not mail anyone a ham.</p>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),GOAL=115,KEY='hams-for-natalie';
+const ham=(x,y,w)=>`<use href="#ham" x="${x}" y="${y}" width="${w}" height="${w*2/3}"/>`;
+let log=[];
+try{const s=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(s))log=s.filter(q=>Number.isInteger(q)&&q>0)}catch{}
+const total=()=>1+log.reduce((a,b)=>a+b,0);
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(log))}catch{}};
+
+$('opts').innerHTML=[[1,'The standard amount of ham.'],[2,'One for each hand.'],[5,'Please bring a vehicle.'],[20,'Please call ahead.'],[114,'We would have some questions.']]
+.map(([q,t],i)=>`<label class="opt"><input type="radio" name="q" id="q${q}" value="${q}"${i?'':' checked'}><b>${q} ham${q>1?'s':''}</b><span>${t}</span></label>`).join('');
+
+$('bars').innerHTML=[['Charging cable, about $19',2],['Phone case, about $49',5],['The phone',115],['Trade-in value of one ham',0]]
+.map(([t,q])=>`<div class="bar${q==115?' big':''}"><span>${t}</span><b>${q} hams</b><i style="width:${q/115*100}%"></i></div>`).join('');
+
+const spots=[[-88,0],[-28,0],[32,0],[-58,-42],[2,-42],[-28,-84]];
+function scale(n){
+  const a=Math.max(-3,13*(1-n/GOAL))*Math.PI/180,L=165,cx=280,cy=78;
+  const lx=cx-L*Math.cos(a),ly=cy-L*Math.sin(a),rx=cx+L*Math.cos(a),ry=cy+L*Math.sin(a);
+  const pan=(x,y)=>`<path d="M${x} ${y}L${x-88} ${y+190}M${x} ${y}L${x+88} ${y+190}" stroke="var(--line)" stroke-width="3"/>
+  <path d="M${x-100} ${y+188}H${x+100}C${x+84} ${y+222} ${x-84} ${y+222} ${x-100} ${y+188}Z" fill="#ffc83d"/><path d="M${x-80} ${y+204}C${x-50} ${y+219} ${x+50} ${y+219} ${x+80} ${y+204}" stroke="#c98a12" stroke-width="5" fill="none"/>`;
+  const k=Math.min(spots.length,Math.max(1,Math.ceil(n/GOAL*spots.length)));
+  const hams=k==1?ham(lx-62,ly+110,126):spots.slice(0,k).map(([x,y])=>ham(lx+x-6,ly+138+y,80)).join('');
+  $('scale').innerHTML=`<ellipse cx="280" cy="410" rx="150" ry="12" fill="#6b1426" opacity=".25"/>
+  <path d="M271 78H289L296 380H264Z" fill="var(--deep)" stroke="var(--line)" stroke-width="2"/><path d="M180 408C190 376 370 376 380 408Z" fill="var(--deep)" stroke="var(--line)" stroke-width="2"/>
+  ${pan(lx,ly)}${pan(rx,ry)}${hams}
+  <g transform="translate(${rx-34} ${ry+50})"><rect width="68" height="138" rx="13" fill="#2b2f36"/><rect x="4" y="4" width="60" height="130" rx="10" fill="#f4f1ee"/><rect x="23" y="10" width="22" height="6" rx="3" fill="#2b2f36"/>
+  <text x="34" y="66" text-anchor="middle" font-family="Work Sans,sans-serif" font-weight="600" font-size="17" fill="#3d0a16">115</text><text x="34" y="83" text-anchor="middle" font-family="Work Sans,sans-serif" font-size="14" fill="#3d0a16">hams</text><rect x="20" y="126" width="28" height="3" rx="1.5" fill="#2b2f36"/></g>
+  <path d="M${lx} ${ly}L${rx} ${ry}" stroke="var(--line)" stroke-width="12" stroke-linecap="round"/><circle cx="280" cy="78" r="17" fill="#ffc83d" stroke="var(--line)" stroke-width="4"/>`;
+}
+function draw(){
+  const n=total();
+  $('n').textContent=n;
+  $('status').textContent=n==1?'The first ham is ours. We wanted to establish momentum.':n<GOAL?`${GOAL-n} to go. Natalie has been informed.`:n==GOAL?'We have reached price parity. Nobody planned for this.':`We are ${n-GOAL} over. Natalie gets a case.`;
+  $('grid').innerHTML=Array.from({length:GOAL},(_,i)=>`<svg viewBox="0 0 126 84"${i<n?' class="on"':''}><use href="#ham"/></svg>`).join('');
+  scale(n);
+}
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const q=+document.querySelector('[name=q]:checked').value,who=$('who').value.trim()||'Anonymous';
+  log.push(q);save();draw();
+  const s=$('slip');s.hidden=false;s.replaceChildren();
+  for(const t of ['Ham receipt',`Received from: ${who}`,`Quantity: ${q} ham${q>1?'s':''}, pledged`,'Please keep this for your records. We will not be keeping any.']){
+    const p=document.createElement('p');p.textContent=t;if(t=='Ham receipt')p.style.fontWeight=600;s.append(p)}
+  const u=document.createElement('button');u.type='button';u.id='undo';u.textContent='Withdraw this ham';
+  u.onclick=()=>{log.pop();save();draw();s.textContent='Your ham has been withdrawn. We will tell Natalie.'};
+  s.append(u);$('who').value='';
+});
+draw();
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({who:$('who').value,q:document.querySelector('[name=q]:checked').value}));
+hot?.ready?.(d=>{if(d?.who)$('who').value=d.who;const r=d?.q&&$('q'+d.q);if(r)r.checked=true});
+}
+</script>
+</body>
+</html>
